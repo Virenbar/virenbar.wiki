@@ -1,1 +1,7 @@
-Welcome to the virenbar wiki!
+* [Software](Software)
+* [Online Services](Service)
+* [Development Resources](Development)
+* [Regular Expression](Regular-Expression)
+* [.NET](.NET)
+* [TypeScript](TypeScript)
+  * [discord.js](discord.js)
