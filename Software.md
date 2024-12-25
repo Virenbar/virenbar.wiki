@@ -48,6 +48,8 @@
 ## Filesystem
 
 * [Advanced Renamer](https://www.advancedrenamer.com/)
+* [dnGrep](https://github.com/dnGrep/dnGrep)
+  Graphical GREP tool for Windows
 * [Everything](https://www.voidtools.com/)  
   Locate files and folders by name instantly.
 * [Lockhunter](https://lockhunter.com/)
