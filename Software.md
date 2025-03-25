@@ -6,6 +6,10 @@
   A lightweight, versatile image viewer
 * [QuickLook](https://github.com/QL-Win/QuickLook)  
   “Quick Look” feature for Windows
+* [klogg](https://github.com/variar/klogg)  
+  Really fast log explorer based on glogg project
+* [Free XML editor (foxe)](http://www.firstobject.com/dn_editor.htm)  
+  High performance text editing and parsing of text files, aligning and indenting XML
 
 ## Text Editors
 
