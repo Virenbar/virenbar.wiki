@@ -45,6 +45,7 @@
 
 * [Convert PNG to ICO](https://convertico.com/)
 * [X-Icon Editor](http://www.xiconeditor.com/)
+* [DevToys](https://devtoys.app/)
 
 ## Colors
 
