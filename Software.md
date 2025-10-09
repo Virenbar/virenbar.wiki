@@ -1,5 +1,3 @@
-# Software
-
 ## File Viewers
 
 * [ImageGlass](https://github.com/d2phap/ImageGlass)  
