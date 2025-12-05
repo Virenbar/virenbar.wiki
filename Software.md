@@ -134,6 +134,7 @@
 * [lively](https://github.com/rocksdanister/lively)
 * [rainmeter](https://github.com/rainmeter/rainmeter)
 * [kando](https://github.com/kando-menu/kando)
+* [Nilesoft Shell](https://nilesoft.org/)
 
 ### RGB
 
