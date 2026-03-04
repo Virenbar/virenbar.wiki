@@ -33,7 +33,7 @@
 
 ## Video Editors
 
-* [DaVinci Resolve 15](https://www.blackmagicdesign.com/products/davinciresolve)
+* [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve)
 * [HandBrake](https://handbrake.fr/)
 * [Openshot](https://openshot.org/)
 * [Shotcut](https://shotcut.org/)
@@ -54,7 +54,10 @@
   Graphical GREP tool for Windows
 * [Everything](https://www.voidtools.com/)  
   Locate files and folders by name instantly
-* [Lockhunter](https://lockhunter.com/)
+* [EverythingToolbar](https://github.com/srwi/EverythingToolbar)  
+  Everything integration for the Windows taskbar.
+* [Lockhunter](https://lockhunter.com/)  
+  LockHunter is a foolproof file unlocker
 * [PowerGREP](https://www.powergrep.com/)  
   Software to Search through Files and Folders on Your PC and Network
 * [ReNamer](https://www.den4b.com/products/renamer)
