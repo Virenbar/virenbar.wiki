@@ -12,8 +12,6 @@
   A web based audio/video streaming application and file manager allowing you to access your music & videos from anywhere, using almost any internet enabled device.
 * [mStream](https://github.com/IrosTheBeggar/mStream)  
   The easiest music streaming server available
-* [Roadie](https://github.com/sphildreth/roadie)  
-  Music Streaming API Server
 * [Funkwhale](https://funkwhale.audio/)
 * [Airsonic](https://airsonic.github.io/)  
   Airsonic, a Free and Open Source community driven media server (fork of Subsonic and Libresonic)
