@@ -125,6 +125,7 @@
 ## Video
 
 * [GUI's for yt-dlp / youtube-dl](https://www.reddit.com/r/youtubedl/wiki/info-guis/)
+* [Open Video Downloader](https://github.com/jely2002/youtube-dl-gui)
 
 ## System
 
